@@ -71,7 +71,7 @@ Digital Sanity uses Android's **AccessibilityService API**. This is the app's co
 - It does not record keystrokes, perform gestures, or interact with other apps.
 - It does not collect or send any data off your device.
 
-The app explains this and asks for your consent during setup before it sends you to Android's settings. You can turn the service off at any time in **Android Settings → Accessibility → Digital Sanity**. If you do, the pause screen stops appearing.
+Before it sends you to Android's settings, the app explains this on a separate screen and asks you to choose **Agree** or **No thanks**. Nothing is turned on unless you agree, and the rest of the app works without it. You can turn the service off at any time in **Android Settings → Accessibility → Digital Sanity**. If you do, the pause screen stops appearing.
 
 ---
 
